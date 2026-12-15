@@ -22,7 +22,7 @@ test = [((160, 7.2), "apple"), ((115, 3.9), "banana"), ((135, 4.1), "banana")]
 
 correct = 0
 
-for features, real in test:
+for features, real in test: 
 
     guess = predict(features)
 
